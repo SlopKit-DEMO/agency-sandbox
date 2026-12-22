@@ -9,3 +9,7 @@ test("lowercases and joins words with dashes", () => {
 test("drops leading and trailing separators", () => {
   assert.equal(slugify("  --Agency sandbox!-- "), "agency-sandbox");
 });
+
+test("folds accented letters to ASCII", () => {
+  assert.equal(slugify("Zażółć gęślą jaźń"), "zazolc-gesla-jazn");
+});
