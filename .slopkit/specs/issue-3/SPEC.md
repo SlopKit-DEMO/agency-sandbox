@@ -1,6 +1,3 @@
----
-mr_iid: 4
----
 # slugify: optional maximum length
 
 Part of #3.
