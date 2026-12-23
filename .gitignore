@@ -1,4 +1,5 @@
 node_modules/
+.hunt/
 .slopkit/notes/
 .slopkit/flue/
 .kit-agency-run/
