@@ -1,0 +1,4 @@
+features = "features"
+steps = ["steps/**/*.ts"]
+runtime = ["node"]
+workers = 1

@@ -1,0 +1,25 @@
+// Hunt Snapshot v1
+
+exports[`A limit equal to the slug length keeps the whole slug 1`] = `
+hello-world
+`;
+
+exports[`A limit landing on a dash leaves no trailing dash 1`] = `
+hello
+`;
+
+exports[`A long title is cut at the last dash inside the limit 1`] = `
+hello-world
+`;
+
+exports[`A title with no dash inside the limit is cut at the limit 1`] = `
+hello
+`;
+
+exports[`A title without a maximum length keeps the whole slug 1`] = `
+hello-world
+`;
+
+exports[`The limit applies to the finished slug, not the title 1`] = `
+zazolc-gesla
+`;
